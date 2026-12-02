@@ -1,7 +1,7 @@
 
 nums = []
 counts = {}
-with open("input.txt", "r", encoding="utf-8") as f:
+with open("day01.in", "r", encoding="utf-8") as f:
     for x in f:
         nums.append(x.strip())
 
